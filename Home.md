@@ -11,5 +11,5 @@ Ning Kang: ningk@seas.upenn.edu
 ## [API Design](https://github.com/robnanarivo/ginger/wiki/API-Design)
 ## [ER Diagram and NoSQL Schema Design](https://github.com/robnanarivo/ginger/wiki/ER-Diagram)
 ## [Feature Assignment](https://github.com/robnanarivo/ginger/wiki/Feature-Assignment)
-## [Security](https://github.com/robnanarivo/ginger/Security)
+## [Security](https://github.com/robnanarivo/ginger/wiki/Security)
 
